@@ -1,0 +1,23 @@
+# Virtual environments
+venv311/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Saved drawings
+aircanvas_*.png
+
+# MediaPipe model file (downloaded automatically on first run)
+*.task
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
